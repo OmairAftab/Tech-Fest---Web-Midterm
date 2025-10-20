@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2025 – Student Registration</title>
+    <link rel="stylesheet" href="register.css">
+    <link rel="shortcut icon" href="COMSATS_Logo-300x300-removebg-preview.png" type="image/x-icon">
+</head>
+<body>
+
+    <div class="login-container">
+         <form>
+
+          <b><p id="heading">Tech Fest Registration 📝</p></br> 
+   
+        <label for="fullname">Full Name:<span id="zruri"> *</span></label><br>
+        <input type="text" id="fullname"  required><br>
+        <p id="nameerror"></p>
+
+    
+        <label for="email">Email Address:<span id="zruri"> *</span></label><br>
+        <input type="email" id="email"  required><br>
+        <p id="emailerror"></p>
+
+      
+        <label for="phone">Phone Number:<span id="zruri"> *</span></label><br>
+        <input type="tel" id="phone" required><br>
+        <p id="phoneerror"></p>
+
+
+
+        <label for="department">Department:<span id="zruri"> *</span></label><br>
+        <select id="department"  required>
+            <option value="">Select Department</option>
+            <option value="SE">SE</option>
+            <option value="CS">CS</option>
+            <option value="IT">IT</option>
+            <option value="AI">AI</option>
+        </select><br>
+        <p id="depterror"></p>
+
+ 
+        <label class="event">Event Type:<span id="zruri"> *</span></label>
+        <div class="radiooptions">
+       <label for=""><input type="radio" id="workshop" name="event" value="Workshop" > Workshop </label> 
+       <label for=""> <input type="radio" id="seminar" name="event" value="Seminar">Seminar</label>
+       <label for=""><input type="radio" id="hackathon" name="event" value="Hackathon"> Hackathon </label> 
+       </div> 
+       <p id="eventerror"></p>
+
+       
+        <label for="comments" class="comments">Comments (optional):</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="40"></textarea><br>
+        <p id="characterleft"></p>
+
+        <input type="submit" value="Submit" id="submit" style="display: none;">
+    </form>
+    </div>
+
+
+    <script src="register.js"></script>
+    
+</body>
+</html>

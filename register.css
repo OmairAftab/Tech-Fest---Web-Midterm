@@ -1,0 +1,116 @@
+*{
+    margin: 0;padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+ background: linear-gradient(to right,#050a12 , #0b1f3a );
+min-height: 100vh;
+}
+
+.login-container{
+  width: 35vw;
+ margin: 60px auto;
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.08);  
+  box-shadow: 0 4px 20px black;
+ text-align: center;
+}
+
+#zruri{
+    color: red;
+}
+
+.radiooptions{
+    display: flex; 
+justify-content: space-around;
+}
+
+#heading{
+    font-size: 4.5vmin;
+   
+       color: #8ab4f8;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+margin-bottom: 26px;
+}
+
+.event{
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+#characterleft{
+    color: white;
+    text-align: right;
+}
+
+#nameerror,#emailerror,#phoneerror,#depterror ,#eventerror{
+    color: red;
+     font-size: 14px;
+    display: block;
+  text-align: left;
+    margin-top: 5px;
+    
+    margin-bottom: 5px;
+    min-height: 18px;
+}
+
+.login-container label{
+    font-size: larger;
+    font-weight: 900;
+    /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+  color: #b0c4de; 
+  display: block;
+  text-align: left;
+  /* margin-bottom: 5px; */
+}
+
+.comments{
+    margin-top: 9px;
+}
+
+
+
+#fullname,#email,#phone,#department,#comments,#submit {
+  width: 100%;
+  padding: 10px;
+  /* margin-bottom: 15px; */
+  border: none;
+  border-radius: 8px;
+  background: #263954;  
+  color: #ffffff;
+}
+
+
+#submit{
+    margin-top: 10px;
+}
+
+
+@media (min-width: 750px) and (max-width: 1000px) {
+    .login-container{
+  width: 50vw; 
+    }
+}
+
+@media (max-width:750px) {
+    .login-container{
+  width: 60vw; 
+    }
+
+}
+
+
+@media (max-width:1200px) {
+    .radiooptions{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .radiooptions label {
+        display: flex;
+        gap: 8px;
+    }
+}
